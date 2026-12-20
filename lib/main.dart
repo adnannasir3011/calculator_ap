@@ -39,7 +39,7 @@ class _CalculatorPageState extends State<CalculatorPage> {
     double answer;
     switch (op) {
       case '+':
-        answer = a + b;
+        answer = a + c;
         break;
       case '-':
         answer = a - b;
